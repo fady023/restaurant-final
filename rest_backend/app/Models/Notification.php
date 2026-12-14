@@ -8,7 +8,7 @@ class Notification extends Model
     protected $fillable = [
         'user_id', 'booking_id', 'message', 'is_read'
     ];
-
+    protected $casts = ['is_read' => 'boolean']; 
   
     public function user()
     {
